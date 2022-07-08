@@ -70,8 +70,8 @@
 <tr>
 <td align="center"><b>WithdrawPoolFee</b></td>
 <td align="left"><pre>
-       </pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">WithdrawPoolFee</a></td>
+       Transfer (index_topic_1 address from, index_topic_2 address to, uint256 value)</pre></td>
+<td><a href="https://testnet.bscscan.com/tx/0x7c850d75e8e4502b942ded2d65e94f90540372ce0db7fc8f508bcde6e1abf076">WithdrawPoolFee</a></td>
 </tr>
 <tr>
 <td align="center"><b>WithdrawFee</b></td>
