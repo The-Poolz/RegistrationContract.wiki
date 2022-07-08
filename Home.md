@@ -8,10 +8,10 @@
 </thead>
 <tbody>
 <tr>
-<td align="center"><b>TransferPoolOwnership</b></td>
+<td align="center"><b>SetFeeToken</b></td>
 <td align="left"><pre>
-       PoolOwnershipTransfered(uint256 PoolId, address NewOwner, address OldOwner)</pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0x54cbdf138be5ad711f648bc2d9e7086d29f064e8afc82e89f36f04b5c69d7e44#eventlog">TransferPoolOwnership</a></td>
+       NewFeeToken(address NewFeeToken, address OldFeeToken)</pre></td>
+<td><a href="https://testnet.bscscan.com/tx/0x432e2d652d55e27b6612e368f287fa9c30b5d24632a07ab52f22bf143f0cd746#eventlog">SetFeeToken</a></td>
 </tr>
 </tbody>
 </table>
