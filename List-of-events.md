@@ -46,20 +46,20 @@
 <tr>
 <td align="center"><b>Register</b></td>
 <td align="left"><pre>
-       NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)<br/>
 <b>if don't pay fee</b>
        TransferIn(uint256 Amount, address From, address Token)
-       NewPoolCreated(uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)
+       NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)
 <br>
 <b>if pay fee with main coin</b>
        TransferIn(uint256 Amount, address From, address Token)
        TransferInETH(uint256 Amount, address From)
-       NewPoolCreated(uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)
+       NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)
 <br>
 <b>if pay fee with erc20 </b>
        TransferIn(uint256 Amount, address From, address Token) 
        TransferIn(uint256 Amount, address From, address Token) 
-       NewPoolCreated(uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)</pre>
+       NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)
+</pre>
 </td>
 <td><a href="https://testnet.bscscan.com/tx/0x1423eed0585bd997529a4d7dc18f4274d2402c5e605155b7d4e7a1d72315a257">Register</a></td>
 </tr>
