@@ -56,10 +56,19 @@
 <tr>
 <td align="center"><b>Register</b></td>
 <td align="left"><pre>
-<b>if don't pay fee</b>
-       TransferIn(uint256 Amount, address From, address Token)
+<b>if don't pay fee and _token is not zero</b>
+<b>if token reserve is 0</b>
+<b>if token reserve is not 0</b>
+       TransferOut(uint256 Amount, address To, address Token)
+       Transfer(address indexed from, address indexed to, uint256 value)
+       NewFeeToken(address NewFeeToken, address OldFeeToken)
        NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)
 <br>
+<b>if don't pay fee and _token is not zero</b>
+       TransferOut(uint256 Amount, address To, address Token)
+       Transfer(address indexed from, address indexed to, uint256 value)
+       NewFeeToken(address NewFeeToken, address OldFeeToken)
+       NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)
 <b>if pay fee with main coin</b>
        TransferIn(uint256 Amount, address From, address Token)
        TransferInETH(uint256 Amount, address From)
