@@ -66,13 +66,13 @@
 <tr>
 <td align="center"><b>SetRegisterToken</b></td>
 <td align="left"><pre>
-       </pre></td>
+       NewFeeToken(_token, FeeToken)</pre></td>
 <td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">SetRegisterToken</a></td>
 </tr>
 <tr>
 <td align="center"><b>SetRegisterPrice</b></td>
 <td align="left"><pre>
-       </pre></td>
+       NewFeeAmount(_amount, Fee)</pre></td>
 <td><a href="https://testnet.bscscan.com/tx/0x416873d8a7c17cd7ff6452bcd39d9dcabeddafcadb40412f8c64ee08c63a364c">SetRegisterPrice</a></td>
 </tr>
 <tr>
