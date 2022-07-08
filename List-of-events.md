@@ -112,12 +112,17 @@ NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address
             TransferOut(uint256 Amount, address To, address Token)
         <b> if FeeToken is zero
             Transfer(address indexed from, address indexed to, uint256 value)
+</pre>
 <td><a href="https://testnet.bscscan.com/tx/0x7c850d75e8e4502b942ded2d65e94f90540372ce0db7fc8f508bcde6e1abf076">WithdrawPoolFee</a></td>
 </tr>
 <tr>
 <td align="center"><b>WithdrawFee</b></td>
 <td align="left"><pre>
-       </pre></td>
+      <b>if FeeToken is not zero</b>
+            TransferOut(uint256 Amount, address To, address Token)
+        <b> if FeeToken is zero
+            Transfer(address indexed from, address indexed to, uint256 value)
+ </pre></td>
 <td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">WithdrawFee</a></td>
 </tr>
 </tbody>
