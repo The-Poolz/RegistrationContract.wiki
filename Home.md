@@ -32,10 +32,10 @@
 <td><a href="https://testnet.bscscan.com/tx/0x1c43994dfeaac26f11051827b99cbab76010d7b0623e82278e7ea36037d5663a#eventlog">Unpause</a></td>
 </tr>
 <tr>
-<td align="center"><b>SetFeeToken</b></td>
+<td align="center"><b>DeactivatePool</b></td>
 <td align="left"><pre>
-       NewFeeToken(address NewFeeToken, address OldFeeToken)</pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0x432e2d652d55e27b6612e368f287fa9c30b5d24632a07ab52f22bf143f0cd746#eventlog">SetFeeToken</a></td>
+       RegistrationPoolDeactivated(uint256 PoolId)</pre></td>
+<td><a href="https://testnet.bscscan.com/tx/0xd06134ea0721086b57f2a6860f1720f39fe5f08c200ddbb4cae56fc56bd99c26">DeactivatePool</a></td>
 </tr>
 <tr>
 <td align="center"><b>SetFeeToken</b></td>
