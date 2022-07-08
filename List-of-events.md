@@ -11,16 +11,16 @@
 <td align="center"><b>SetFeeToken</b></td>
 <td align="left"><pre>
        <b>if token reserve is 0</b>
-       NewFeeToken(address NewFeeToken, address OldFeeToken)</pre></td>
+       NewFeeToken(address NewFeeToken, address OldFeeToken)
 <br>
-<b>if token reserve is 0 and FeeToken is not zero</b>
+       <b>if token reserve is 0 and FeeToken is not zero</b>
        TransferOut(uint256 Amount, address To, address Token)
        Transfer(address indexed from, address indexed to, uint256 value)
-       NewFeeToken(address NewFeeToken, address OldFeeToken)</pre></td>
+       NewFeeToken(address NewFeeToken, address OldFeeToken)
 <br>
-<b>if token reserve is 0 and FeeToken is zero</b>
+       <b>if token reserve is 0 and FeeToken is zero</b>
        Transfer(address indexed from, address indexed to, uint256 value)
-       NewFeeToken(address NewFeeToken, address OldFeeToken)</pre></td>
+       NewFeeToken(address NewFeeToken, address OldFeeToken)</pre>
 <td><a href="https://testnet.bscscan.com/tx/0x432e2d652d55e27b6612e368f287fa9c30b5d24632a07ab52f22bf143f0cd746#eventlog">SetFeeToken</a></td>
 </tr>
 <tr>
@@ -76,17 +76,17 @@
 <tr>
 <td align="center"><b>SetRegisterToken</b></td>
 <td align="left"><pre>
-<b>if token reserve is 0</b>
-       NewFeeToken(_token, FeeToken)</pre></td>
+       <b>if token reserve is 0</b>
+       NewFeeToken(address NewFeeToken, address OldFeeToken)
 <br>
-<b>if token reserve is 0 and FeeToken is not zero</b>
+       <b>if token reserve is 0 and FeeToken is not zero</b>
        TransferOut(uint256 Amount, address To, address Token)
        Transfer(address indexed from, address indexed to, uint256 value)
-       NewFeeToken(_token, FeeToken)</pre></td>
+       NewFeeToken(address NewFeeToken, address OldFeeToken)
 <br>
-<b>if token reserve is 0 and FeeToken is zero</b>
+       <b>if token reserve is 0 and FeeToken is zero</b>
        Transfer(address indexed from, address indexed to, uint256 value)
-       NewFeeToken(address NewFeeToken, address OldFeeToken)</pre></td>
+       NewFeeToken(address NewFeeToken, address OldFeeToken)</pre>
 <td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">SetRegisterToken</a></td>
 </tr>
 <tr>
