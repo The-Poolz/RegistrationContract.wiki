@@ -77,7 +77,7 @@
 <b>if pay fee with erc20 </b>
        TransferIn(uint256 Amount, address From, address Token) 
        TransferIn(uint256 Amount, address From, address Token) 
-
+<br>
 NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)
 </pre>
 </td>
