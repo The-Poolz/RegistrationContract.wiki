@@ -44,10 +44,10 @@
 <td><a href="https://testnet.bscscan.com/tx/0x06d54e0a57726838da8c34fdda0fbdb13d482c97b37a807ec4bbad9a8fccd09c">ActivatePool</a></td>
 </tr>
 <tr>
-<td align="center"><b>SetFeeToken</b></td>
+<td align="center"><b>Register</b></td>
 <td align="left"><pre>
-       NewFeeToken(address NewFeeToken, address OldFeeToken)</pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0x432e2d652d55e27b6612e368f287fa9c30b5d24632a07ab52f22bf143f0cd746#eventlog">SetFeeToken</a></td>
+       NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)</pre></td>
+<td><a href="https://testnet.bscscan.com/tx/0x1423eed0585bd997529a4d7dc18f4274d2402c5e605155b7d4e7a1d72315a257">Register</a></td>
 </tr>
 <tr>
 <td align="center"><b>SetFeeToken</b></td>
