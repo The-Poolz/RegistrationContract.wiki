@@ -50,10 +50,34 @@
 <td><a href="https://testnet.bscscan.com/tx/0x1423eed0585bd997529a4d7dc18f4274d2402c5e605155b7d4e7a1d72315a257">Register</a></td>
 </tr>
 <tr>
-<td align="center"><b>SetFeeToken</b></td>
+<td align="center"><b>SetRegisterToken</b></td>
 <td align="left"><pre>
-       NewFeeToken(address NewFeeToken, address OldFeeToken)</pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0x432e2d652d55e27b6612e368f287fa9c30b5d24632a07ab52f22bf143f0cd746#eventlog">SetFeeToken</a></td>
+       </pre></td>
+<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">SetRegisterToken</a></td>
+</tr>
+<tr>
+<td align="center"><b>SetRegisterPrice</b></td>
+<td align="left"><pre>
+       </pre></td>
+<td><a href="https://testnet.bscscan.com/tx/0x416873d8a7c17cd7ff6452bcd39d9dcabeddafcadb40412f8c64ee08c63a364c">SetRegisterPrice</a></td>
+</tr>
+<tr>
+<td align="center"><b>SetRegisterToken</b></td>
+<td align="left"><pre>
+       </pre></td>
+<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">SetRegisterToken</a></td>
+</tr>
+<tr>
+<td align="center"><b>SetRegisterToken</b></td>
+<td align="left"><pre>
+       </pre></td>
+<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">SetRegisterToken</a></td>
+</tr>
+<tr>
+<td align="center"><b>SetRegisterToken</b></td>
+<td align="left"><pre>
+       </pre></td>
+<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">SetRegisterToken</a></td>
 </tr>
 </tbody>
 </table>
