@@ -10,15 +10,10 @@
 <tr>
 <td align="center"><b>SetFeeToken</b></td>
 <td align="left"><pre>
-<b>if token reserve is 0</b>
-   NewFeeToken(address NewFeeToken, address OldFeeToken)
-<br>
 <b>if token reserve is 0 and FeeToken is not zero</b>
    TransferOut(uint256 Amount, address To, address Token)
-   NewFeeToken(address NewFeeToken, address OldFeeToken)
 <br>
-<b>if token reserve is 0 and FeeToken is zero</b>
-   NewFeeToken(address NewFeeToken, address OldFeeToken)</pre>
+NewFeeToken(address NewFeeToken, address OldFeeToken)</pre>
 <td><a href="https://testnet.bscscan.com/tx/0x432e2d652d55e27b6612e368f287fa9c30b5d24632a07ab52f22bf143f0cd746#eventlog">SetFeeToken</a></td>
 </tr>
 <tr>
