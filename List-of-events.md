@@ -68,16 +68,16 @@
 <td><a href="https://testnet.bscscan.com/tx/0xdb57ba6db9e94d4156a8917b88b1a11f7fe48a46753f647fa4163476c606f9f6">EditValues</a></td>
 </tr>
 <tr>
-<td align="center"><b>SetRegisterToken</b></td>
+<td align="center"><b>WithdrawPoolFee</b></td>
 <td align="left"><pre>
        </pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">SetRegisterToken</a></td>
+<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">WithdrawPoolFee</a></td>
 </tr>
 <tr>
-<td align="center"><b>SetRegisterToken</b></td>
+<td align="center"><b>WithdrawFee</b></td>
 <td align="left"><pre>
        </pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">SetRegisterToken</a></td>
+<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">WithdrawFee</a></td>
 </tr>
 </tbody>
 </table>
