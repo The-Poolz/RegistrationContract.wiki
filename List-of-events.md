@@ -47,18 +47,16 @@
 <td align="center"><b>Register</b></td>
 <td align="left"><pre>
        NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)</pre><br/>
-if don't pay fee
+<b>if don't pay fee</b>
        TransferIn(uint256 Amount, address From, address Token)
        NewPoolCreated(uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)
-
-
-if pay fee with main coin
+<br>
+<b>if pay fee with main coin</b>
        TransferIn(uint256 Amount, address From, address Token)
        TransferInETH(uint256 Amount, address From)
        NewPoolCreated(uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)
-
-
-if pay fee with erc20 
+<br>
+<b>if pay fee with erc20 </b>
        TransferIn(uint256 Amount, address From, address Token) 
        TransferIn(uint256 Amount, address From, address Token) 
        NewPoolCreated(uint256 PoolId, address Token, uint256 StartTime, uint256 FinishTime, uint256 StartAmount, address Owner)
