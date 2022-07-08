@@ -67,11 +67,11 @@
        NewFeeToken(address NewFeeToken, address OldFeeToken)
        NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)
 <br>
-<b>if don't pay fee and _token is not zero</b>
-       TransferOut(uint256 Amount, address To, address Token)
-       Transfer(address indexed from, address indexed to, uint256 value)
-       NewFeeToken(address NewFeeToken, address OldFeeToken)
+<b>if don't pay fee and _fee is not zero</b>
+      <b>if token reserve is 0</b>
+       NewFeeAmount(uint256 NewFeeAmount, uint256 OldFeeAmount)
        NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)
+<br>
 <b>if pay fee with main coin</b>
        TransferIn(uint256 Amount, address From, address Token)
        TransferInETH(uint256 Amount, address From)
