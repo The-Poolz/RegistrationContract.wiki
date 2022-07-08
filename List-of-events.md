@@ -67,7 +67,6 @@
            NewFeeToken(address NewFeeToken, address OldFeeToken)
     <br>
     <b>if _fee is not zero</b>
-      <b>if token reserve is 0</b>
        NewFeeAmount(uint256 NewFeeAmount, uint256 OldFeeAmount)
        <br>
 <b>if pay fee with main coin</b>
