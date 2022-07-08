@@ -82,14 +82,14 @@ NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address
 <tr>
 <td align="center"><b>SetRegisterToken</b></td>
 <td align="left"><pre>
-       <b>if token reserve is 0</b>
+<b>if token reserve is 0</b>
        NewFeeToken(address NewFeeToken, address OldFeeToken)
 <br>
-       <b>if token reserve is 0 and FeeToken is not zero</b>
+<b>if token reserve is 0 and FeeToken is not zero</b>
        TransferOut(uint256 Amount, address To, address Token)
        NewFeeToken(address NewFeeToken, address OldFeeToken)
 <br>
-       <b>if token reserve is 0 and FeeToken is zero</b>
+<b>if token reserve is 0 and FeeToken is zero</b>
        NewFeeToken(address NewFeeToken, address OldFeeToken)</pre>
 <td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">SetRegisterToken</a></td>
 </tr>
@@ -118,10 +118,10 @@ NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address
 <tr>
 <td align="center"><b>WithdrawFee</b></td>
 <td align="left"><pre>
-      <b>if FeeToken is not zero</b>
-            TransferOut(uint256 Amount, address To, address Token)
-        <b> if FeeToken is zero
-            Transfer(address indexed from, address indexed to, uint256 value)
+<b>if FeeToken is not zero</b>
+    TransferOut(uint256 Amount, address To, address Token)
+<b> if FeeToken is zero
+    Transfer(address indexed from, address indexed to, uint256 value)
  </pre></td>
 <td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">WithdrawFee</a></td>
 </tr>
