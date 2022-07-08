@@ -60,6 +60,7 @@
     <b>if token reserve is 0</b>
        NewFeeToken(address NewFeeToken, address OldFeeToken)
        NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)
+<br>
     <b>if token reserve is not 0</b>
        TransferOut(uint256 Amount, address To, address Token)
        Transfer(address indexed from, address indexed to, uint256 value)
