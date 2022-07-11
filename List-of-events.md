@@ -49,15 +49,10 @@ NewFeeToken(address NewFeeToken, address OldFeeToken)</pre>
 <tr>
 <td align="center"><b>Register</b></td>
 <td align="left"><pre>
-<b>if don't pay fee</b>
-
-<b>if pay fee with main coin</b>
-       OwnershipTransferred(address indexed previousOwner, address indexed newOwner)
-       NewFeeAmount(uint256 NewFeeAmount, uint256 OldFeeAmount)
-<br>
-<b>if pay fee with erc20 </b>
-       OwnershipTransferred(address indexed previousOwner, address indexed newOwner)
+<b>if (_token != address(0))</b>
        NewFeeToken(address NewFeeToken, address OldFeeToken)
+<br>
+<b>if (_fee != 0)</b>
        NewFeeAmount(uint256 NewFeeAmount, uint256 OldFeeAmount)
 <br>
 NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)
