@@ -38,13 +38,13 @@ NewFeeToken(address NewFeeToken, address OldFeeToken)</pre>
 <td align="center"><b>DeactivatePool</b></td>
 <td align="left"><pre>
        RegistrationPoolDeactivated(uint256 PoolId)</pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0xd06134ea0721086b57f2a6860f1720f39fe5f08c200ddbb4cae56fc56bd99c26">DeactivatePool</a></td>
+<td><a href="https://testnet.bscscan.com/tx/0xd06134ea0721086b57f2a6860f1720f39fe5f08c200ddbb4cae56fc56bd99c26#eventlog">DeactivatePool</a></td>
 </tr>
 <tr>
 <td align="center"><b>ActivatePool</b></td>
 <td align="left"><pre>
        RegistrationPoolActivated(uint256 PoolId)</pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0x06d54e0a57726838da8c34fdda0fbdb13d482c97b37a807ec4bbad9a8fccd09c">ActivatePool</a></td>
+<td><a href="https://testnet.bscscan.com/tx/0x06d54e0a57726838da8c34fdda0fbdb13d482c97b37a807ec4bbad9a8fccd09c#eventlog">ActivatePool</a></td>
 </tr>
 <tr>
 <td align="center"><b>Register</b></td>
@@ -58,7 +58,7 @@ NewFeeToken(address NewFeeToken, address OldFeeToken)</pre>
 NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address TokenFee, uint256 Fee)
 </pre>
 </td>
-<td><a href="https://testnet.bscscan.com/tx/0x1423eed0585bd997529a4d7dc18f4274d2402c5e605155b7d4e7a1d72315a257">Register</a></td>
+<td><a href="https://testnet.bscscan.com/tx/0x1423eed0585bd997529a4d7dc18f4274d2402c5e605155b7d4e7a1d72315a257#eventlog">Register</a></td>
 </tr>
 <tr>
 <td align="center"><b>SetRegisterToken</b></td>
@@ -72,19 +72,19 @@ NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address
 <br>
 <b>if token reserve is 0 and FeeToken is zero</b>
        NewFeeToken(address NewFeeToken, address OldFeeToken)</pre>
-<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">SetRegisterToken</a></td>
+<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3#eventlog">SetRegisterToken</a></td>
 </tr>
 <tr>
 <td align="center"><b>SetRegisterPrice</b></td>
 <td align="left"><pre>
        NewFeeAmount(_amount, Fee)</pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0x416873d8a7c17cd7ff6452bcd39d9dcabeddafcadb40412f8c64ee08c63a364c">SetRegisterPrice</a></td>
+<td><a href="https://testnet.bscscan.com/tx/0x416873d8a7c17cd7ff6452bcd39d9dcabeddafcadb40412f8c64ee08c63a364c#eventlog">SetRegisterPrice</a></td>
 </tr>
 <tr>
 <td align="center"><b>EditValues</b></td>
 <td align="left"><pre>
        SignUpValuesChanged(string[] NewValues, string[] OldValues)</pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0xdb57ba6db9e94d4156a8917b88b1a11f7fe48a46753f647fa4163476c606f9f6">EditValues</a></td>
+<td><a href="https://testnet.bscscan.com/tx/0xdb57ba6db9e94d4156a8917b88b1a11f7fe48a46753f647fa4163476c606f9f6#eventlog">EditValues</a></td>
 </tr>
 <tr>
 <td align="center"><b>WithdrawPoolFee</b></td>
@@ -94,7 +94,7 @@ NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address
 <b> if FeeToken is zero
     Transfer(address indexed from, address indexed to, uint256 value)
 </pre>
-<td><a href="https://testnet.bscscan.com/tx/0x7c850d75e8e4502b942ded2d65e94f90540372ce0db7fc8f508bcde6e1abf076">WithdrawPoolFee</a></td>
+<td><a href="https://testnet.bscscan.com/tx/0x7c850d75e8e4502b942ded2d65e94f90540372ce0db7fc8f508bcde6e1abf076#eventlog">WithdrawPoolFee</a></td>
 </tr>
 <tr>
 <td align="center"><b>WithdrawFee</b></td>
@@ -104,7 +104,7 @@ NewRegistrationPoolCreated(uint256 PoolId, string[] Keys, address Owner, address
 <b> if FeeToken is zero
     Transfer(address indexed from, address indexed to, uint256 value)
  </pre></td>
-<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3">WithdrawFee</a></td>
+<td><a href="https://testnet.bscscan.com/tx/0x7464042ff63de66e5c5d7dbe28a58cc74c1aacc54e99e0235180c4ab4cd72bc3#eventlog">WithdrawFee</a></td>
 </tr>
 </tbody>
 </table>
